@@ -1,0 +1,766 @@
+{
+  "voice": "De înregistrat cu vocea autorizată; nicio voce clonată sau generată aici.",
+  "lines": [
+    {
+      "id": "voice-001",
+      "text": "Atinge o podoabă și ascultă cum se numește.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-017.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Atinge fiecare obiect și ascultă cum se numește."
+    },
+    {
+      "id": "voice-002",
+      "text": "Acesta este bradul.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-018.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Brad."
+    },
+    {
+      "id": "voice-003",
+      "text": "Acesta este globul.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-019.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Glob."
+    },
+    {
+      "id": "voice-004",
+      "text": "Aceasta este steluța.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-020.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Steluță."
+    },
+    {
+      "id": "voice-005",
+      "text": "Aceasta este beteala.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-021.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Beteală."
+    },
+    {
+      "id": "voice-006",
+      "text": "Acesta este fulgul.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-022.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Fulg de nea."
+    },
+    {
+      "id": "voice-007",
+      "text": "Acesta este cadoul.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-023.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Cadou."
+    },
+    {
+      "id": "voice-008",
+      "text": "Arată-mi bradul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-027.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi bradul!"
+    },
+    {
+      "id": "voice-009",
+      "text": "Arată-mi globul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-028.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Unde este globul?"
+    },
+    {
+      "id": "voice-010",
+      "text": "Arată-mi steluța!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-029.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Atinge steluța!"
+    },
+    {
+      "id": "voice-011",
+      "text": "Arată-mi beteala!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-030.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Găsește beteala!"
+    },
+    {
+      "id": "voice-012",
+      "text": "Arată-mi fulgul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-031.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi fulgul de nea!"
+    },
+    {
+      "id": "voice-013",
+      "text": "Arată-mi cadoul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-032.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Unde este cadoul?"
+    },
+    {
+      "id": "voice-014",
+      "text": "Arată-mi bradul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-048.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi bradul mare!"
+    },
+    {
+      "id": "voice-015",
+      "text": "Atinge brăduțul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-050.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Atinge brăduțul mic!"
+    },
+    {
+      "id": "voice-016",
+      "text": "Acesta este brăduțul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-052.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo! Acesta este bradul mare!"
+    },
+    {
+      "id": "voice-017",
+      "text": "Acesta este brăduțul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-053.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai găsit brăduțul mic!"
+    },
+    {
+      "id": "voice-018",
+      "text": "Unu.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-074.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Unu."
+    },
+    {
+      "id": "voice-019",
+      "text": "Doi.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-075.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Doi."
+    },
+    {
+      "id": "voice-020",
+      "text": "Trei.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-076.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Trei."
+    },
+    {
+      "id": "voice-021",
+      "text": "Atinge fiecare globuleț. Numărăm împreună!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-073.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Atinge fiecare globuleț!"
+    },
+    {
+      "id": "voice-022",
+      "text": "Găsește grupul cu tot atâtea globulețe.",
+      "locale": "ro-RO",
+      "file": null,
+      "status": "fallback_browser",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă."
+    },
+    {
+      "id": "voice-023",
+      "text": "Da! Sunt tot atâtea globulețe!",
+      "locale": "ro-RO",
+      "file": null,
+      "status": "fallback_browser",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă."
+    },
+    {
+      "id": "voice-024",
+      "text": "Alege o piesă, apoi atinge locul ei. Poți și să o tragi.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-196.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Alege o piesă, apoi atinge locul ei. Poți și să o tragi."
+    },
+    {
+      "id": "voice-025",
+      "text": "Acum atinge locul din brăduleț.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-197.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Acum atinge locul din brăduleț."
+    },
+    {
+      "id": "voice-026",
+      "text": "Piesa s-a potrivit!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-185.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Se potrivește!"
+    },
+    {
+      "id": "voice-027",
+      "text": "Ai întregit brădulețul! Ce frumos este!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-180.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai reușit!"
+    },
+    {
+      "id": "voice-028",
+      "text": "Alege o podoabă, apoi atinge o crenguță.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-145.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Alege o podoabă!"
+    },
+    {
+      "id": "voice-029",
+      "text": "Atinge o crenguță unde vrei podoaba.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-146.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Pune podoaba în brad!"
+    },
+    {
+      "id": "voice-030",
+      "text": "Așezăm podoaba pe o crenguță.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-146.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Pune podoaba în brad!"
+    },
+    {
+      "id": "voice-031",
+      "text": "Ce brăduț frumos ai împodobit!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-158.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ce brăduț minunat ai împodobit!"
+    },
+    {
+      "id": "voice-032",
+      "text": "Ridicăm mânuțele!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-163.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ridicăm mânuțele!"
+    },
+    {
+      "id": "voice-033",
+      "text": "Ne legănăm ușor!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-165.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ne legănăm ușor!"
+    },
+    {
+      "id": "voice-034",
+      "text": "Batem din palme!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-168.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Batem din palme!"
+    },
+    {
+      "id": "voice-035",
+      "text": "Ne aplecăm!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-169.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ne aplecăm ușor!"
+    },
+    {
+      "id": "voice-036",
+      "text": "Ne ridicăm!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-170.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ne ridicăm!"
+    },
+    {
+      "id": "voice-037",
+      "text": "Ne ridicăm de lângă ecran. Facem loc și dansăm împreună!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-161.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să ne ridicăm și să dansăm împreună!"
+    },
+    {
+      "id": "voice-038",
+      "text": "Mai încercăm o dată. Ascultă și privește.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-039",
+      "text": "Mai încercăm o dată. Privește cei doi brăduți.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-040",
+      "text": "Mai încercăm o dată. Caută aceeași culoare.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-041",
+      "text": "Mai încercăm. Atingem globurile și le numărăm.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-042",
+      "text": "Încercăm în alt loc. Privește silueta.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-189.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Încearcă și aici!"
+    },
+    {
+      "id": "voice-043",
+      "text": "Ai descoperit toate podoabele!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-045.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Foarte bine! Ai descoperit toate obiectele!"
+    },
+    {
+      "id": "voice-044",
+      "text": "Ai găsit brazii mari și mici!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-056.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Foarte bine! Ai descoperit brăduții!"
+    },
+    {
+      "id": "voice-045",
+      "text": "Ce brăduț colorat am făcut!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-071.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ce frumos arată brădulețul cu globulețele lui colorate!"
+    },
+    {
+      "id": "voice-046",
+      "text": "Am numărat până la trei!",
+      "locale": "ro-RO",
+      "file": null,
+      "status": "fallback_browser",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă."
+    },
+    {
+      "id": "voice-047",
+      "text": "Mulțumim, mici dansatori!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-178.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ce frumos am dansat împreună!"
+    },
+    {
+      "id": "voice-048",
+      "text": "Arată-mi globul roșu!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-062.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Găsește globul roșu!"
+    },
+    {
+      "id": "voice-049",
+      "text": "Bravo! Ai găsit globul roșu!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-066.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo! Ai găsit globul roșu!"
+    },
+    {
+      "id": "voice-050",
+      "text": "Arată-mi globul galben!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-063.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Unde este globul galben?"
+    },
+    {
+      "id": "voice-051",
+      "text": "Bravo! Ai găsit globul galben!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-067.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Acesta este globul galben!"
+    },
+    {
+      "id": "voice-052",
+      "text": "Arată-mi globul albastru!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-064.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Atinge globul albastru!"
+    },
+    {
+      "id": "voice-053",
+      "text": "Bravo! Ai găsit globul albastru!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-068.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai găsit globul albastru!"
+    },
+    {
+      "id": "voice-054",
+      "text": "Arată-mi globul verde!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-065.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi globul verde!"
+    },
+    {
+      "id": "voice-055",
+      "text": "Bravo! Ai găsit globul verde!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-069.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Acesta este globul verde!"
+    },
+    {
+      "id": "voice-056",
+      "text": "Bravo! Ai găsit bradul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-036.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo! Acesta este bradul!"
+    },
+    {
+      "id": "voice-057",
+      "text": "Bravo! Ai găsit globul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-037.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai găsit globul!"
+    },
+    {
+      "id": "voice-058",
+      "text": "Bravo! Ai găsit steluța!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-038.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Aceasta este steluța!"
+    },
+    {
+      "id": "voice-059",
+      "text": "Bravo! Ai găsit beteala!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-039.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai găsit beteala!"
+    },
+    {
+      "id": "voice-060",
+      "text": "Bravo! Ai găsit fulgul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-040.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Acesta este fulgul de nea!"
+    },
+    {
+      "id": "voice-061",
+      "text": "Bravo! Ai găsit cadoul!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-041.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai găsit cadoul!"
+    },
+    {
+      "id": "voice-062",
+      "text": "Patru.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-077.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Patru."
+    },
+    {
+      "id": "voice-063",
+      "text": "Cinci.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-078.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Cinci."
+    },
+    {
+      "id": "voice-064",
+      "text": "Am numărat până la cinci!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-107.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ce bine ai numărat!"
+    },
+    {
+      "id": "voice-065",
+      "text": "Ai descoperit obiectele mari și mici!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-181.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Foarte bine!"
+    },
+    {
+      "id": "voice-066",
+      "text": "Ai găsit bradul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-052.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo! Acesta este bradul mare!"
+    },
+    {
+      "id": "voice-067",
+      "text": "Arată-mi bradul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-049.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Unde este brăduțul mic?"
+    },
+    {
+      "id": "voice-068",
+      "text": "Ai găsit bradul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-053.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Ai găsit brăduțul mic!"
+    },
+    {
+      "id": "voice-069",
+      "text": "Mai încercăm o dată. Privește cei doi brazi.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-070",
+      "text": "Arată-mi globul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-199.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi globul mare!"
+    },
+    {
+      "id": "voice-071",
+      "text": "Ai găsit globul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-179.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo!"
+    },
+    {
+      "id": "voice-072",
+      "text": "Arată-mi globul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-200.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi globul mic!"
+    },
+    {
+      "id": "voice-073",
+      "text": "Ai găsit globul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-179.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo!"
+    },
+    {
+      "id": "voice-074",
+      "text": "Mai încercăm o dată. Privește cele două globuri.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-075",
+      "text": "Arată-mi steaua mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-201.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi steaua mare!"
+    },
+    {
+      "id": "voice-076",
+      "text": "Ai găsit steaua mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-179.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo!"
+    },
+    {
+      "id": "voice-077",
+      "text": "Arată-mi steaua mică!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-202.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi steaua mică!"
+    },
+    {
+      "id": "voice-078",
+      "text": "Ai găsit steaua mică!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-179.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo!"
+    },
+    {
+      "id": "voice-079",
+      "text": "Mai încercăm o dată. Privește cele două stele.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-080",
+      "text": "Arată-mi cadoul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-203.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi cadoul mare!"
+    },
+    {
+      "id": "voice-081",
+      "text": "Ai găsit cadoul mare!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-179.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo!"
+    },
+    {
+      "id": "voice-082",
+      "text": "Arată-mi cadoul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-204.mp3",
+      "status": "recorded_exact",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Arată-mi cadoul mic!"
+    },
+    {
+      "id": "voice-083",
+      "text": "Ai găsit cadoul mic!",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-179.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Bravo!"
+    },
+    {
+      "id": "voice-084",
+      "text": "Mai încercăm o dată. Privește cele două cadouri.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-187.mp3",
+      "status": "recorded_equivalent",
+      "direction": "Voce caldă, lentă, naturală. Fără presiune sau exuberanță excesivă.",
+      "recorded_text": "Hai să mai încercăm!"
+    },
+    {
+      "id": "voice-extra-85",
+      "text": "Refacem brădulețul, bucată cu bucată.",
+      "locale": "ro-RO",
+      "file": "audio/voice/clip-198.mp3",
+      "status": "recorded_exact",
+      "recorded_text": "Refacem brădulețul, bucată cu bucată."
+    }
+  ]
+}
