@@ -1,0 +1,13 @@
+BRĂDULEȚ — Actualizare audio V4
+
+204 de fișiere ElevenLabs asociate prin ordinea textului furnizat (nu prin transcriere automată). Secțiunea numărare este duplicată; păstrată pentru trasabilitate. Toate fișierele sunt incluse, nu toate sunt declanșate în joc.
+
+Cerințele fără înregistrări exacte sau echivalente rămân pe vocea românească a browserului, când disponibilă, ori sunt afișate pentru adult. Jocul de numărare utilizează cerințe și feedback pentru cantitățile 1–5.
+
+Muzică: nivel implicit 12%, ducking la 12% din nivelul muzical în timpul vocii, crossfade aproximativ 2,4 s, control independent al muzicii și vocii.
+
+Cele nouă replici suplimentare sunt integrate, în ordinea furnizată. Unele replici fără înregistrare rămân pe vocea browserului.
+
+Distribuție: păstrează licențele muzicale și verifică dacă distribuirea fișierelor în repository public este permisă.
+
+Verificare: sintaxa JavaScript și resursele locale, inventarul audio și integritatea arhivei. Testarea browserului a fost blocată (ERR_BLOCKED_BY_ADMINISTRATOR); nu este confirmată auditiv pe hardware. Nu s-au modificat fișierele online. Versiunea compilată, nu codul sursă original.

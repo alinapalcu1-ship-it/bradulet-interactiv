@@ -1,0 +1,818 @@
+[
+  {
+    "file": "audio/voice/clip-001.mp3",
+    "text": "Bună, copii! Bine ați venit în lumea brădulețului!"
+  },
+  {
+    "file": "audio/voice/clip-002.mp3",
+    "text": "Afară ninge, iar un brăduleț drăguț ne așteaptă să ne jucăm împreună!"
+  },
+  {
+    "file": "audio/voice/clip-003.mp3",
+    "text": "Haideți să-i descoperim povestea!"
+  },
+  {
+    "file": "audio/voice/clip-004.mp3",
+    "text": "Ascultăm poezia."
+  },
+  {
+    "file": "audio/voice/clip-005.mp3",
+    "text": "Ne jucăm împreună."
+  },
+  {
+    "file": "audio/voice/clip-006.mp3",
+    "text": "Alege un joc!"
+  },
+  {
+    "file": "audio/voice/clip-007.mp3",
+    "text": "Hai să ascultăm încă o dată!"
+  },
+  {
+    "file": "audio/voice/clip-008.mp3",
+    "text": "Să descoperim un alt joc!"
+  },
+  {
+    "file": "audio/voice/clip-009.mp3",
+    "text": "Privește brădulețul și ascultă poezia!"
+  },
+  {
+    "file": "audio/voice/clip-010.mp3",
+    "text": "Uite cum ninge peste brăduleț!"
+  },
+  {
+    "file": "audio/voice/clip-011.mp3",
+    "text": "Brrr! Ce frig este afară!"
+  },
+  {
+    "file": "audio/voice/clip-012.mp3",
+    "text": "Hai, brădulețule, în căsuța noastră!"
+  },
+  {
+    "file": "audio/voice/clip-013.mp3",
+    "text": "Aici este cald și bine!"
+  },
+  {
+    "file": "audio/voice/clip-014.mp3",
+    "text": "Ce frumos strălucește brădulețul!"
+  },
+  {
+    "file": "audio/voice/clip-015.mp3",
+    "text": "Hai să spunem poezia împreună!"
+  },
+  {
+    "file": "audio/voice/clip-016.mp3",
+    "text": "Hai să descoperim podoabele de Crăciun!"
+  },
+  {
+    "file": "audio/voice/clip-017.mp3",
+    "text": "Atinge fiecare obiect și ascultă cum se numește."
+  },
+  {
+    "file": "audio/voice/clip-018.mp3",
+    "text": "Brad."
+  },
+  {
+    "file": "audio/voice/clip-019.mp3",
+    "text": "Glob."
+  },
+  {
+    "file": "audio/voice/clip-020.mp3",
+    "text": "Steluță."
+  },
+  {
+    "file": "audio/voice/clip-021.mp3",
+    "text": "Beteală."
+  },
+  {
+    "file": "audio/voice/clip-022.mp3",
+    "text": "Fulg de nea."
+  },
+  {
+    "file": "audio/voice/clip-023.mp3",
+    "text": "Cadou."
+  },
+  {
+    "file": "audio/voice/clip-024.mp3",
+    "text": "Fundiță."
+  },
+  {
+    "file": "audio/voice/clip-025.mp3",
+    "text": "Clopoțel."
+  },
+  {
+    "file": "audio/voice/clip-026.mp3",
+    "text": "Luminițe."
+  },
+  {
+    "file": "audio/voice/clip-027.mp3",
+    "text": "Arată-mi bradul!"
+  },
+  {
+    "file": "audio/voice/clip-028.mp3",
+    "text": "Unde este globul?"
+  },
+  {
+    "file": "audio/voice/clip-029.mp3",
+    "text": "Atinge steluța!"
+  },
+  {
+    "file": "audio/voice/clip-030.mp3",
+    "text": "Găsește beteala!"
+  },
+  {
+    "file": "audio/voice/clip-031.mp3",
+    "text": "Arată-mi fulgul de nea!"
+  },
+  {
+    "file": "audio/voice/clip-032.mp3",
+    "text": "Unde este cadoul?"
+  },
+  {
+    "file": "audio/voice/clip-033.mp3",
+    "text": "Atinge fundița!"
+  },
+  {
+    "file": "audio/voice/clip-034.mp3",
+    "text": "Găsește clopoțelul!"
+  },
+  {
+    "file": "audio/voice/clip-035.mp3",
+    "text": "Arată-mi luminițele!"
+  },
+  {
+    "file": "audio/voice/clip-036.mp3",
+    "text": "Bravo! Acesta este bradul!"
+  },
+  {
+    "file": "audio/voice/clip-037.mp3",
+    "text": "Ai găsit globul!"
+  },
+  {
+    "file": "audio/voice/clip-038.mp3",
+    "text": "Aceasta este steluța!"
+  },
+  {
+    "file": "audio/voice/clip-039.mp3",
+    "text": "Ai găsit beteala!"
+  },
+  {
+    "file": "audio/voice/clip-040.mp3",
+    "text": "Acesta este fulgul de nea!"
+  },
+  {
+    "file": "audio/voice/clip-041.mp3",
+    "text": "Ai găsit cadoul!"
+  },
+  {
+    "file": "audio/voice/clip-042.mp3",
+    "text": "Aceasta este fundița!"
+  },
+  {
+    "file": "audio/voice/clip-043.mp3",
+    "text": "Ai găsit clopoțelul!"
+  },
+  {
+    "file": "audio/voice/clip-044.mp3",
+    "text": "Acestea sunt luminițele!"
+  },
+  {
+    "file": "audio/voice/clip-045.mp3",
+    "text": "Foarte bine! Ai descoperit toate obiectele!"
+  },
+  {
+    "file": "audio/voice/clip-046.mp3",
+    "text": "Privește cei doi brăduți!"
+  },
+  {
+    "file": "audio/voice/clip-047.mp3",
+    "text": "Unul este mare, iar celălalt este mic."
+  },
+  {
+    "file": "audio/voice/clip-048.mp3",
+    "text": "Arată-mi bradul mare!"
+  },
+  {
+    "file": "audio/voice/clip-049.mp3",
+    "text": "Unde este brăduțul mic?"
+  },
+  {
+    "file": "audio/voice/clip-050.mp3",
+    "text": "Atinge brăduțul mic!"
+  },
+  {
+    "file": "audio/voice/clip-051.mp3",
+    "text": "Găsește bradul mare!"
+  },
+  {
+    "file": "audio/voice/clip-052.mp3",
+    "text": "Bravo! Acesta este bradul mare!"
+  },
+  {
+    "file": "audio/voice/clip-053.mp3",
+    "text": "Ai găsit brăduțul mic!"
+  },
+  {
+    "file": "audio/voice/clip-054.mp3",
+    "text": "Mare."
+  },
+  {
+    "file": "audio/voice/clip-055.mp3",
+    "text": "Mic."
+  },
+  {
+    "file": "audio/voice/clip-056.mp3",
+    "text": "Foarte bine! Ai descoperit brăduții!"
+  },
+  {
+    "file": "audio/voice/clip-057.mp3",
+    "text": "Brădulețul are nevoie de globulețe colorate. Hai să le descoperim împreună!"
+  },
+  {
+    "file": "audio/voice/clip-058.mp3",
+    "text": "Roșu."
+  },
+  {
+    "file": "audio/voice/clip-059.mp3",
+    "text": "Galben."
+  },
+  {
+    "file": "audio/voice/clip-060.mp3",
+    "text": "Albastru."
+  },
+  {
+    "file": "audio/voice/clip-061.mp3",
+    "text": "Verde."
+  },
+  {
+    "file": "audio/voice/clip-062.mp3",
+    "text": "Găsește globul roșu!"
+  },
+  {
+    "file": "audio/voice/clip-063.mp3",
+    "text": "Unde este globul galben?"
+  },
+  {
+    "file": "audio/voice/clip-064.mp3",
+    "text": "Atinge globul albastru!"
+  },
+  {
+    "file": "audio/voice/clip-065.mp3",
+    "text": "Arată-mi globul verde!"
+  },
+  {
+    "file": "audio/voice/clip-066.mp3",
+    "text": "Bravo! Ai găsit globul roșu!"
+  },
+  {
+    "file": "audio/voice/clip-067.mp3",
+    "text": "Acesta este globul galben!"
+  },
+  {
+    "file": "audio/voice/clip-068.mp3",
+    "text": "Ai găsit globul albastru!"
+  },
+  {
+    "file": "audio/voice/clip-069.mp3",
+    "text": "Acesta este globul verde!"
+  },
+  {
+    "file": "audio/voice/clip-070.mp3",
+    "text": "Pune globul în brad!"
+  },
+  {
+    "file": "audio/voice/clip-071.mp3",
+    "text": "Ce frumos arată brădulețul cu globulețele lui colorate!"
+  },
+  {
+    "file": "audio/voice/clip-072.mp3",
+    "text": "Hai să numărăm globulețele!"
+  },
+  {
+    "file": "audio/voice/clip-073.mp3",
+    "text": "Atinge fiecare globuleț!"
+  },
+  {
+    "file": "audio/voice/clip-074.mp3",
+    "text": "Unu."
+  },
+  {
+    "file": "audio/voice/clip-075.mp3",
+    "text": "Doi."
+  },
+  {
+    "file": "audio/voice/clip-076.mp3",
+    "text": "Trei."
+  },
+  {
+    "file": "audio/voice/clip-077.mp3",
+    "text": "Patru."
+  },
+  {
+    "file": "audio/voice/clip-078.mp3",
+    "text": "Cinci."
+  },
+  {
+    "file": "audio/voice/clip-079.mp3",
+    "text": "Un glob."
+  },
+  {
+    "file": "audio/voice/clip-080.mp3",
+    "text": "Două globuri."
+  },
+  {
+    "file": "audio/voice/clip-081.mp3",
+    "text": "Trei globuri."
+  },
+  {
+    "file": "audio/voice/clip-082.mp3",
+    "text": "Patru globuri."
+  },
+  {
+    "file": "audio/voice/clip-083.mp3",
+    "text": "Cinci globuri."
+  },
+  {
+    "file": "audio/voice/clip-084.mp3",
+    "text": "Unde este un singur glob?"
+  },
+  {
+    "file": "audio/voice/clip-085.mp3",
+    "text": "Arată-mi două globuri!"
+  },
+  {
+    "file": "audio/voice/clip-086.mp3",
+    "text": "Găsește trei globuri!"
+  },
+  {
+    "file": "audio/voice/clip-087.mp3",
+    "text": "Unde sunt patru globuri?"
+  },
+  {
+    "file": "audio/voice/clip-088.mp3",
+    "text": "Arată-mi cinci globuri!"
+  },
+  {
+    "file": "audio/voice/clip-089.mp3",
+    "text": "Bravo! Ai găsit un singur glob!"
+  },
+  {
+    "file": "audio/voice/clip-090.mp3",
+    "text": "Foarte bine! Sunt două globuri!"
+  },
+  {
+    "file": "audio/voice/clip-091.mp3",
+    "text": "Ai găsit trei globuri!"
+  },
+  {
+    "file": "audio/voice/clip-092.mp3",
+    "text": "Bravo! Sunt patru globuri!"
+  },
+  {
+    "file": "audio/voice/clip-093.mp3",
+    "text": "Minunat! Ai găsit cinci globuri!"
+  },
+  {
+    "file": "audio/voice/clip-094.mp3",
+    "text": "Hai să numărăm împreună!"
+  },
+  {
+    "file": "audio/voice/clip-095.mp3",
+    "text": "Unu, doi!"
+  },
+  {
+    "file": "audio/voice/clip-096.mp3",
+    "text": "Unu, doi, trei!"
+  },
+  {
+    "file": "audio/voice/clip-097.mp3",
+    "text": "Unu, doi, trei, patru!"
+  },
+  {
+    "file": "audio/voice/clip-098.mp3",
+    "text": "Unu, doi, trei, patru, cinci!"
+  },
+  {
+    "file": "audio/voice/clip-099.mp3",
+    "text": "Pune un glob în brad!"
+  },
+  {
+    "file": "audio/voice/clip-100.mp3",
+    "text": "Pune două globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-101.mp3",
+    "text": "Pune trei globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-102.mp3",
+    "text": "Pune patru globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-103.mp3",
+    "text": "Pune cinci globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-104.mp3",
+    "text": "Mai avem nevoie de un globuleț!"
+  },
+  {
+    "file": "audio/voice/clip-105.mp3",
+    "text": "Hai să numărăm încă o dată!"
+  },
+  {
+    "file": "audio/voice/clip-106.mp3",
+    "text": "Ai pus toate globulețele!"
+  },
+  {
+    "file": "audio/voice/clip-107.mp3",
+    "text": "Ce bine ai numărat!"
+  },
+  {
+    "file": "audio/voice/clip-108.mp3",
+    "text": "Hai să numărăm globulețele!"
+  },
+  {
+    "file": "audio/voice/clip-109.mp3",
+    "text": "Atinge fiecare globuleț!"
+  },
+  {
+    "file": "audio/voice/clip-110.mp3",
+    "text": "Unu."
+  },
+  {
+    "file": "audio/voice/clip-111.mp3",
+    "text": "Doi."
+  },
+  {
+    "file": "audio/voice/clip-112.mp3",
+    "text": "Trei."
+  },
+  {
+    "file": "audio/voice/clip-113.mp3",
+    "text": "Patru."
+  },
+  {
+    "file": "audio/voice/clip-114.mp3",
+    "text": "Cinci."
+  },
+  {
+    "file": "audio/voice/clip-115.mp3",
+    "text": "Un glob."
+  },
+  {
+    "file": "audio/voice/clip-116.mp3",
+    "text": "Două globuri."
+  },
+  {
+    "file": "audio/voice/clip-117.mp3",
+    "text": "Trei globuri."
+  },
+  {
+    "file": "audio/voice/clip-118.mp3",
+    "text": "Patru globuri."
+  },
+  {
+    "file": "audio/voice/clip-119.mp3",
+    "text": "Cinci globuri."
+  },
+  {
+    "file": "audio/voice/clip-120.mp3",
+    "text": "Unde este un singur glob?"
+  },
+  {
+    "file": "audio/voice/clip-121.mp3",
+    "text": "Arată-mi două globuri!"
+  },
+  {
+    "file": "audio/voice/clip-122.mp3",
+    "text": "Găsește trei globuri!"
+  },
+  {
+    "file": "audio/voice/clip-123.mp3",
+    "text": "Unde sunt patru globuri?"
+  },
+  {
+    "file": "audio/voice/clip-124.mp3",
+    "text": "Arată-mi cinci globuri!"
+  },
+  {
+    "file": "audio/voice/clip-125.mp3",
+    "text": "Bravo! Ai găsit un singur glob!"
+  },
+  {
+    "file": "audio/voice/clip-126.mp3",
+    "text": "Foarte bine! Sunt două globuri!"
+  },
+  {
+    "file": "audio/voice/clip-127.mp3",
+    "text": "Ai găsit trei globuri!"
+  },
+  {
+    "file": "audio/voice/clip-128.mp3",
+    "text": "Bravo! Sunt patru globuri!"
+  },
+  {
+    "file": "audio/voice/clip-129.mp3",
+    "text": "Minunat! Ai găsit cinci globuri!"
+  },
+  {
+    "file": "audio/voice/clip-130.mp3",
+    "text": "Hai să numărăm împreună!"
+  },
+  {
+    "file": "audio/voice/clip-131.mp3",
+    "text": "Unu, doi!"
+  },
+  {
+    "file": "audio/voice/clip-132.mp3",
+    "text": "Unu, doi, trei!"
+  },
+  {
+    "file": "audio/voice/clip-133.mp3",
+    "text": "Unu, doi, trei, patru!"
+  },
+  {
+    "file": "audio/voice/clip-134.mp3",
+    "text": "Unu, doi, trei, patru, cinci!"
+  },
+  {
+    "file": "audio/voice/clip-135.mp3",
+    "text": "Pune un glob în brad!"
+  },
+  {
+    "file": "audio/voice/clip-136.mp3",
+    "text": "Pune două globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-137.mp3",
+    "text": "Pune trei globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-138.mp3",
+    "text": "Pune patru globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-139.mp3",
+    "text": "Pune cinci globuri în brad!"
+  },
+  {
+    "file": "audio/voice/clip-140.mp3",
+    "text": "Mai avem nevoie de un globuleț!"
+  },
+  {
+    "file": "audio/voice/clip-141.mp3",
+    "text": "Hai să numărăm încă o dată!"
+  },
+  {
+    "file": "audio/voice/clip-142.mp3",
+    "text": "Ai pus toate globulețele!"
+  },
+  {
+    "file": "audio/voice/clip-143.mp3",
+    "text": "Ce bine ai numărat!"
+  },
+  {
+    "file": "audio/voice/clip-144.mp3",
+    "text": "Brădulețul nostru a ajuns în căsuța călduroasă. Hai să-l împodobim de Crăciun!"
+  },
+  {
+    "file": "audio/voice/clip-145.mp3",
+    "text": "Alege o podoabă!"
+  },
+  {
+    "file": "audio/voice/clip-146.mp3",
+    "text": "Pune podoaba în brad!"
+  },
+  {
+    "file": "audio/voice/clip-147.mp3",
+    "text": "Alege un globuleț!"
+  },
+  {
+    "file": "audio/voice/clip-148.mp3",
+    "text": "Unde vrei să așezi globul?"
+  },
+  {
+    "file": "audio/voice/clip-149.mp3",
+    "text": "Ce globuleț frumos!"
+  },
+  {
+    "file": "audio/voice/clip-150.mp3",
+    "text": "Hai să punem și beteală!"
+  },
+  {
+    "file": "audio/voice/clip-151.mp3",
+    "text": "Alege o fundiță!"
+  },
+  {
+    "file": "audio/voice/clip-152.mp3",
+    "text": "Pune steluța în vârful bradului!"
+  },
+  {
+    "file": "audio/voice/clip-153.mp3",
+    "text": "Mai vrei să adaugi o podoabă?"
+  },
+  {
+    "file": "audio/voice/clip-154.mp3",
+    "text": "Ce frumos se împodobește brădulețul!"
+  },
+  {
+    "file": "audio/voice/clip-155.mp3",
+    "text": "Hai să aprindem luminițele!"
+  },
+  {
+    "file": "audio/voice/clip-156.mp3",
+    "text": "Ești pregătit pentru surpriză?"
+  },
+  {
+    "file": "audio/voice/clip-157.mp3",
+    "text": "Ooo! Privește cum strălucește!"
+  },
+  {
+    "file": "audio/voice/clip-158.mp3",
+    "text": "Ce brăduț minunat ai împodobit!"
+  },
+  {
+    "file": "audio/voice/clip-159.mp3",
+    "text": "Acum brădulețul nostru este pregătit pentru Crăciun!"
+  },
+  {
+    "file": "audio/voice/clip-160.mp3",
+    "text": "Îți mulțumesc că m-ai ajutat!"
+  },
+  {
+    "file": "audio/voice/clip-161.mp3",
+    "text": "Hai să ne ridicăm și să dansăm împreună!"
+  },
+  {
+    "file": "audio/voice/clip-162.mp3",
+    "text": "Suntem brăduți în pădurea fermecată!"
+  },
+  {
+    "file": "audio/voice/clip-163.mp3",
+    "text": "Ridicăm mânuțele!"
+  },
+  {
+    "file": "audio/voice/clip-164.mp3",
+    "text": "Întindem brațele ca niște crenguțe!"
+  },
+  {
+    "file": "audio/voice/clip-165.mp3",
+    "text": "Ne legănăm ușor!"
+  },
+  {
+    "file": "audio/voice/clip-166.mp3",
+    "text": "Ne legănăm într-o parte."
+  },
+  {
+    "file": "audio/voice/clip-167.mp3",
+    "text": "Și în cealaltă parte."
+  },
+  {
+    "file": "audio/voice/clip-168.mp3",
+    "text": "Batem din palme!"
+  },
+  {
+    "file": "audio/voice/clip-169.mp3",
+    "text": "Ne aplecăm ușor!"
+  },
+  {
+    "file": "audio/voice/clip-170.mp3",
+    "text": "Ne ridicăm!"
+  },
+  {
+    "file": "audio/voice/clip-171.mp3",
+    "text": "Ne învârtim încet!"
+  },
+  {
+    "file": "audio/voice/clip-172.mp3",
+    "text": "Țopăim ca iepurașii!"
+  },
+  {
+    "file": "audio/voice/clip-173.mp3",
+    "text": "Mergem ca ursuleții!"
+  },
+  {
+    "file": "audio/voice/clip-174.mp3",
+    "text": "Prindem fulgii de nea!"
+  },
+  {
+    "file": "audio/voice/clip-175.mp3",
+    "text": "Suflăm ușor peste fulgi!"
+  },
+  {
+    "file": "audio/voice/clip-176.mp3",
+    "text": "Și acum stăm nemișcați, ca niște brăduți!"
+  },
+  {
+    "file": "audio/voice/clip-177.mp3",
+    "text": "Bravo, micuților brăduți!"
+  },
+  {
+    "file": "audio/voice/clip-178.mp3",
+    "text": "Ce frumos am dansat împreună!"
+  },
+  {
+    "file": "audio/voice/clip-179.mp3",
+    "text": "Bravo!"
+  },
+  {
+    "file": "audio/voice/clip-180.mp3",
+    "text": "Ai reușit!"
+  },
+  {
+    "file": "audio/voice/clip-181.mp3",
+    "text": "Foarte bine!"
+  },
+  {
+    "file": "audio/voice/clip-182.mp3",
+    "text": "Ce frumos!"
+  },
+  {
+    "file": "audio/voice/clip-183.mp3",
+    "text": "Ai găsit!"
+  },
+  {
+    "file": "audio/voice/clip-184.mp3",
+    "text": "Exact acolo!"
+  },
+  {
+    "file": "audio/voice/clip-185.mp3",
+    "text": "Se potrivește!"
+  },
+  {
+    "file": "audio/voice/clip-186.mp3",
+    "text": "Minunat!"
+  },
+  {
+    "file": "audio/voice/clip-187.mp3",
+    "text": "Hai să mai încercăm!"
+  },
+  {
+    "file": "audio/voice/clip-188.mp3",
+    "text": "Privește încă o dată!"
+  },
+  {
+    "file": "audio/voice/clip-189.mp3",
+    "text": "Încearcă și aici!"
+  },
+  {
+    "file": "audio/voice/clip-190.mp3",
+    "text": "Ascultă încă o dată!"
+  },
+  {
+    "file": "audio/voice/clip-191.mp3",
+    "text": "Continuăm împreună!"
+  },
+  {
+    "file": "audio/voice/clip-192.mp3",
+    "text": "Ce frumos ne-am jucat astăzi!"
+  },
+  {
+    "file": "audio/voice/clip-193.mp3",
+    "text": "Brădulețul îți mulțumește!"
+  },
+  {
+    "file": "audio/voice/clip-194.mp3",
+    "text": "Pe curând, micuțule prieten!"
+  },
+  {
+    "file": "audio/voice/clip-195.mp3",
+    "text": "Crăciun fericit, copii!"
+  },
+  {
+    "file": "audio/voice/clip-196.mp3",
+    "text": "Alege o piesă, apoi atinge locul ei. Poți și să o tragi."
+  },
+  {
+    "file": "audio/voice/clip-197.mp3",
+    "text": "Acum atinge locul din brăduleț."
+  },
+  {
+    "file": "audio/voice/clip-198.mp3",
+    "text": "Refacem brădulețul, bucată cu bucată."
+  },
+  {
+    "file": "audio/voice/clip-199.mp3",
+    "text": "Arată-mi globul mare!"
+  },
+  {
+    "file": "audio/voice/clip-200.mp3",
+    "text": "Arată-mi globul mic!"
+  },
+  {
+    "file": "audio/voice/clip-201.mp3",
+    "text": "Arată-mi steaua mare!"
+  },
+  {
+    "file": "audio/voice/clip-202.mp3",
+    "text": "Arată-mi steaua mică!"
+  },
+  {
+    "file": "audio/voice/clip-203.mp3",
+    "text": "Arată-mi cadoul mare!"
+  },
+  {
+    "file": "audio/voice/clip-204.mp3",
+    "text": "Arată-mi cadoul mic!"
+  }
+]
