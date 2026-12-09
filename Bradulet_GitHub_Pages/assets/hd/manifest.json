@@ -1,0 +1,52 @@
+[
+  {
+    "file": "public/assets/hd/ball-red.png",
+    "width": 455,
+    "height": 574
+  },
+  {
+    "file": "public/assets/hd/ball-yellow.png",
+    "width": 454,
+    "height": 574
+  },
+  {
+    "file": "public/assets/hd/ball-blue.png",
+    "width": 459,
+    "height": 580
+  },
+  {
+    "file": "public/assets/hd/ball-green.png",
+    "width": 459,
+    "height": 581
+  },
+  {
+    "file": "public/assets/hd/gift.png",
+    "width": 393,
+    "height": 406
+  },
+  {
+    "file": "public/assets/hd/snowflake.png",
+    "width": 346,
+    "height": 384
+  },
+  {
+    "file": "public/assets/hd/bow.png",
+    "width": 443,
+    "height": 346
+  },
+  {
+    "file": "public/assets/hd/bauble_gold.png",
+    "width": 342,
+    "height": 440
+  },
+  {
+    "file": "public/assets/hd/wooden_house.png",
+    "width": 364,
+    "height": 432
+  },
+  {
+    "file": "public/assets/hd/top-star.png",
+    "width": 409,
+    "height": 455
+  }
+]

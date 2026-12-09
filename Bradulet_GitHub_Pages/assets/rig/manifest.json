@@ -1,0 +1,34 @@
+{
+  "bear-arm-left.png": {
+    "width": 167,
+    "height": 343
+  },
+  "bear-arm-right.png": {
+    "width": 172,
+    "height": 342
+  },
+  "bear-body.png": {
+    "width": 541,
+    "height": 1002
+  },
+  "fir-arm-left.png": {
+    "width": 538,
+    "height": 914
+  },
+  "fir-arm-right.png": {
+    "width": 538,
+    "height": 914
+  },
+  "rabbit-arm-left.png": {
+    "width": 161,
+    "height": 340
+  },
+  "rabbit-arm-right.png": {
+    "width": 162,
+    "height": 343
+  },
+  "rabbit-body.png": {
+    "width": 566,
+    "height": 1170
+  }
+}
